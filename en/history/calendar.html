@@ -39,8 +39,8 @@
 <script>(function(){var imgs=[].slice.call(document.querySelectorAll('.ph-day img'));function load(el){if(el.dataset.phLoaded==="1")return;el.dataset.phLoaded="1";el.loading="eager";var s=el.getAttribute("src");if(s)el.setAttribute("src",s);}if(!("IntersectionObserver" in window)){imgs.forEach(load);return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:"700px 0px"});imgs.forEach(function(i){io.observe(i);});})();</script>
 <script>(function(){var d=new Date();var md=String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");document.querySelectorAll('.ph-day[data-date="'+md+'"],.ph-event[data-date="'+md+'"]').forEach(function(el){el.classList.add("today")});})();</script>
 <script>(function(){var imgs=[].slice.call(document.querySelectorAll('.ph-day img'));function load(el){if(el.dataset.phLoaded==="1")return;el.dataset.phLoaded="1";el.loading="eager";var s=el.getAttribute("src");if(s)el.setAttribute("src",s);}if(!("IntersectionObserver" in window)){imgs.forEach(load);return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:"700px 0px"});imgs.forEach(function(i){io.observe(i);});})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=20261202h">
-<link rel="stylesheet" href="/assets/static.css?v=20261202h">
+<link rel="stylesheet" href="/assets/app.css?v=20261202i">
+<link rel="stylesheet" href="/assets/static.css?v=20261202i">
 </head>
 <body class="static-body" data-site="paint" data-lang="en">
 <div class="s-shell">
@@ -79,5 +79,5 @@
 </footer>
 <nav class="tabbar site-tabbar" aria-label="Mobile navigation"><a href="https://chenhua.net/en/" class="tab">Home</a><a href="https://paint.chenhua.net/en/" class="tab on">Painting</a><a href="https://painting.chenhua.net/en/" class="tab">Learn</a><a href="https://photo.chenhua.net/en/" class="tab">Photo Hist.</a><a href="https://photography.chenhua.net/en/" class="tab">Photo Learn</a><a href="https://ai.chenhua.net/en/" class="tab">AI</a><a href="https://chenhua.net/en/images/" class="tab">Images</a><a href="https://netcn.org/" class="tab">Directory</a></nav>
 </div>
-<script src="/assets/site.js?v=20261202h"></script>
+<script src="/assets/site.js?v=20261202i"></script>
 </body></html>
